@@ -18,18 +18,19 @@ export const CATEGORIES = [
     id: 'current', name: 'אקטואליה',
     feeds: [
       { source: 'ynet', url: 'https://www.ynet.co.il/Integration/StoryRss2.xml' },
-      { source: 'Times of Israel', url: 'https://www.timesofisrael.com/feed/' },
       { source: 'BBC World', url: 'https://feeds.bbci.co.uk/news/world/rss.xml' },
       { source: 'Al Jazeera', url: 'https://www.aljazeera.com/xml/rss/all.xml' },
     ],
   },
   {
-    id: 'security', name: 'ביטחון',
+    id: 'security', name: 'ביטחון', maxAgeH: 96, // defense sites publish less often
     feeds: [
+      { source: 'BBC Middle East', url: 'https://feeds.bbci.co.uk/news/world/middle_east/rss.xml' },
       { source: 'Defense News', url: 'https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml' },
       { source: 'Breaking Defense', url: 'https://breakingdefense.com/feed/' },
+      { source: 'Defense One', url: 'https://www.defenseone.com/rss/all/' },
+      { source: 'War on the Rocks', url: 'https://warontherocks.com/feed/' },
       { source: 'The War Zone', url: 'https://www.twz.com/feed' },
-      { source: 'Times of Israel – ביטחון', url: 'https://www.timesofisrael.com/israel-and-the-region/feed/' },
     ],
   },
   {
@@ -147,7 +148,7 @@ async function loadCategory(cat) {
   const perSource = await Promise.all(cat.feeds.map(async (f) => {
     try {
       const items = parseFeed(await fetchText(f.url))
-        .filter((it) => !it.date || now - Date.parse(it.date) < MAX_AGE_H * 3600e3)
+        .filter((it) => !it.date || now - Date.parse(it.date) < (cat.maxAgeH || MAX_AGE_H) * 3600e3)
         .sort((a, b) => (b.date || '').localeCompare(a.date || ''))
         .slice(0, PER_FEED)
         .map((it) => ({ ...it, source: f.source }));

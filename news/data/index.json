@@ -1,1 +1,320 @@
-{"days":[]}
+{
+  "days": [
+    {
+      "date": "2026-12-14",
+      "factId": "f001",
+      "factTitle": "אוניברסיטת אוקספורד ותיקה מהאימפריה האצטקית",
+      "riddleId": "r001",
+      "riddleQuestion": "מחבט וכדור עולים יחד 1.10 ₪. המחבט יקר מהכדור בשקל אחד בדיוק. כמה עולה הכדור?",
+      "headlines": [
+        {
+          "c": "current",
+          "t": "ניהל כנופיית שודדים ממעצר - בהשראת המנגה: עונש מוות ל\"בוס\" שהטיל אימה על יפן",
+          "l": "https://www.ynet.co.il/news/article/by8n9i6gxe",
+          "s": "ynet"
+        },
+        {
+          "c": "current",
+          "t": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+          "l": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+          "s": "BBC World"
+        },
+        {
+          "c": "current",
+          "t": "Players attack referee at a Uganda match over a decision dispute",
+          "l": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
+          "s": "Al Jazeera"
+        },
+        {
+          "c": "current",
+          "t": "נתניהו על ועדת החקירה הממלכתית: \"זו ועדת טיוח שתוצאותיה ידועות מראש\"",
+          "l": "https://www.ynet.co.il/news/article/hjr00wvtlxe",
+          "s": "ynet"
+        },
+        {
+          "c": "current",
+          "t": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+          "l": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+          "s": "BBC World"
+        },
+        {
+          "c": "current",
+          "t": "Lebanon judge summons former PM, dozens others over Beirut port blast",
+          "l": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
+          "s": "Al Jazeera"
+        },
+        {
+          "c": "current",
+          "t": "מיליוני צפיות, רבבות לייקים, יותר מ-100 מדינות: הנאום הוויראלי של לפיד",
+          "l": "https://www.ynet.co.il/news/article/by472lag7l",
+          "s": "ynet"
+        },
+        {
+          "c": "current",
+          "t": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
+          "l": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+          "s": "BBC World"
+        },
+        {
+          "c": "current",
+          "t": "Hospital struck in Taiz as fighting intensifies across Yemen",
+          "l": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
+          "s": "Al Jazeera"
+        },
+        {
+          "c": "current",
+          "t": "בדרך חזרה מטראמפ: גישושים לקיום פגישה בין איזנקוט למלך מרוקו",
+          "l": "https://www.ynet.co.il/news/article/ryrpwvag7l",
+          "s": "ynet"
+        },
+        {
+          "c": "security",
+          "t": "China shows stealth jets, copters, drones at in-your-face air show for the world",
+          "l": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
+          "s": "Defense News"
+        },
+        {
+          "c": "security",
+          "t": "Beyond the tyranny of distance: Rethinking military readiness in the Pacific",
+          "l": "https://breakingdefense.com/2026/12/beyond-the-tyranny-of-distance-rethinking-military-readiness-in-the-pacific/",
+          "s": "Breaking Defense"
+        },
+        {
+          "c": "security",
+          "t": "Defense tech industry bracing for funding contraction",
+          "l": "https://breakingdefense.com/2026/12/defense-tech-industry-bracing-for-funding-contraction/",
+          "s": "Breaking Defense"
+        },
+        {
+          "c": "tech",
+          "t": "התוכנית הזו תסדר לכם פיילוטים אצל לקוחות גלובליים",
+          "l": "https://www.geektime.co.il/optimove-accelerator-2026/",
+          "s": "גיקטיים"
+        },
+        {
+          "c": "tech",
+          "t": "AI vultures devour remains of bankrupt companies and feast on employee data",
+          "l": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+          "s": "Ars Technica"
+        },
+        {
+          "c": "tech",
+          "t": "The best games of 2026",
+          "l": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+          "s": "The Verge"
+        },
+        {
+          "c": "tech",
+          "t": "In 2027, Apple could launch smart glasses and so many iPhones",
+          "l": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+          "s": "TechCrunch"
+        },
+        {
+          "c": "tech",
+          "t": "אחרי שסירב לאקזיט, סטארטאפ הקוונטום הישראלי חושף סבב גיוס חדש",
+          "l": "https://www.geektime.co.il/quamcore-raises-34m/",
+          "s": "גיקטיים"
+        },
+        {
+          "c": "tech",
+          "t": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+          "l": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+          "s": "Ars Technica"
+        },
+        {
+          "c": "tech",
+          "t": "Xbox lifts bans triggered by profane GTA VI achievement",
+          "l": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+          "s": "The Verge"
+        },
+        {
+          "c": "tech",
+          "t": "The best apps to make new friends right now",
+          "l": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+          "s": "TechCrunch"
+        },
+        {
+          "c": "tech",
+          "t": "אילת רוצה את הסטארטאפ שלכם, ויש לה הצעה בשווי מיליון שקל בשנה",
+          "l": "https://www.geektime.co.il/open-seanovation-2026/",
+          "s": "גיקטיים"
+        },
+        {
+          "c": "tech",
+          "t": "Justice made more music for GTA VI than the rest of their albums combined",
+          "l": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+          "s": "The Verge"
+        },
+        {
+          "c": "economy",
+          "t": "הדוח שחושף: לקרפור יש גירעון של מעל מיליארד שקל בהון החוזר",
+          "l": "https://www.globes.co.il/news/article.aspx?did=1001567372#utm_source=RSS",
+          "s": "גלובס"
+        },
+        {
+          "c": "economy",
+          "t": "AJ Bell latest firm hit by suspected cyber attack",
+          "l": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+          "s": "BBC Business"
+        },
+        {
+          "c": "economy",
+          "t": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+          "l": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+          "s": "CNBC"
+        },
+        {
+          "c": "economy",
+          "t": "רשת הסופרמרקטים סיטי מרקט מתרחבת בהשקעה של כ-18 מיליון שקל",
+          "l": "https://www.globes.co.il/news/article.aspx?did=1001567368#utm_source=RSS",
+          "s": "גלובס"
+        },
+        {
+          "c": "economy",
+          "t": "Woman wins a shop rent-free for a year",
+          "l": "https://www.bbc.co.uk/news/videos/cq4gnm01ygklo?at_medium=RSS&at_campaign=rss",
+          "s": "BBC Business"
+        },
+        {
+          "c": "economy",
+          "t": "We're selling more shares of a big 2026 winner to protect profits",
+          "l": "https://www.cnbc.com/investingclub/2026/12/14/were-selling-more-shares-of-a-big-2026-winner-to-protect-profits-.html",
+          "s": "CNBC"
+        },
+        {
+          "c": "economy",
+          "t": "איזנקוט התחייב: \"בתוך שנה וחצי - חמאס יפורק או יושמד\"",
+          "l": "https://www.globes.co.il/news/article.aspx?did=1001567309#utm_source=RSS",
+          "s": "גלובס"
+        },
+        {
+          "c": "economy",
+          "t": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+          "l": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+          "s": "BBC Business"
+        },
+        {
+          "c": "economy",
+          "t": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+          "l": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+          "s": "CNBC"
+        },
+        {
+          "c": "economy",
+          "t": "זה הסוקר שיחליף את מנו גבע בחדשות 12",
+          "l": "https://www.globes.co.il/news/article.aspx?did=1001567346#utm_source=RSS",
+          "s": "גלובס"
+        },
+        {
+          "c": "science",
+          "t": "Geminid meteor shower peaks in one of the most active displays of the year",
+          "l": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+          "s": "BBC Science"
+        },
+        {
+          "c": "science",
+          "t": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
+          "l": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
+          "s": "ScienceDaily"
+        },
+        {
+          "c": "science",
+          "t": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+          "l": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+          "s": "NASA"
+        },
+        {
+          "c": "science",
+          "t": "Landslip leaves 3ft cracks on fast-eroding coast",
+          "l": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
+          "s": "BBC Science"
+        },
+        {
+          "c": "science",
+          "t": "The secret to deeper, more restorative sleep may begin long before bedtime",
+          "l": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
+          "s": "ScienceDaily"
+        },
+        {
+          "c": "science",
+          "t": "Record Heat in California’s Coastal Waters",
+          "l": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+          "s": "NASA"
+        },
+        {
+          "c": "science",
+          "t": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+          "l": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+          "s": "BBC Science"
+        },
+        {
+          "c": "science",
+          "t": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+          "l": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+          "s": "ScienceDaily"
+        },
+        {
+          "c": "science",
+          "t": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+          "l": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+          "s": "NASA"
+        },
+        {
+          "c": "science",
+          "t": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+          "l": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+          "s": "ScienceDaily"
+        },
+        {
+          "c": "history",
+          "t": "835: In the Sweet Dew incident, Emperor Wenzong of the Tang dynasty conspired to kill the powerful eunuchs of the Tang court, but the plot was foiled.",
+          "l": "https://en.wikipedia.org/wiki/Sweet_Dew_incident",
+          "s": "ויקיפדיה · היום בהיסטוריה"
+        },
+        {
+          "c": "history",
+          "t": "1814: War of 1812: The Royal Navy seizes control of Lake Borgne, Louisiana.",
+          "l": "https://en.wikipedia.org/wiki/War_of_1812",
+          "s": "ויקיפדיה · היום בהיסטוריה"
+        },
+        {
+          "c": "history",
+          "t": "1863: American Civil War: The Battle of Bean's Station, the final battle of the Knoxville campaign, was fought in Grainger County, Tennessee.",
+          "l": "https://en.wikipedia.org/wiki/American_Civil_War",
+          "s": "ויקיפדיה · היום בהיסטוריה"
+        },
+        {
+          "c": "history",
+          "t": "1913: Haruna (pictured), the fourth and last Japanese battlecruiser of the Kongō class, was launched and went on to serve in both world wars.",
+          "l": "https://en.wikipedia.org/wiki/Japanese_battleship_Haruna",
+          "s": "ויקיפדיה · היום בהיסטוריה"
+        },
+        {
+          "c": "history",
+          "t": "1948: American physicists Thomas T. Goldsmith Jr. and Estle Ray Mann were awarded a patent for their cathode-ray tube amusement device, the first interactive electronic game.",
+          "l": "https://en.wikipedia.org/wiki/Thomas_T._Goldsmith_Jr.",
+          "s": "ויקיפדיה · היום בהיסטוריה"
+        },
+        {
+          "c": "history",
+          "t": "1972: Upon completing the third extra-vehicular activity of Apollo 17, American astronaut Gene Cernan became the last person to date to walk on the Moon.",
+          "l": "https://en.wikipedia.org/wiki/Extravehicular_activity",
+          "s": "ויקיפדיה · היום בהיסטוריה"
+        },
+        {
+          "c": "history",
+          "t": "1998: Kosovo War: Yugoslav forces ambushed a group of Kosovo Liberation Army militants attempting to smuggle weapons into Yugoslavia from Albania.",
+          "l": "https://en.wikipedia.org/wiki/Kosovo_War",
+          "s": "ויקיפדיה · היום בהיסטוריה"
+        },
+        {
+          "c": "history",
+          "t": "2008: Iraq War: Shoes were tossed at U.S. president George W. Bush during his joint press conference with Iraqi prime minister Nouri al-Maliki in Baghdad.",
+          "l": "https://en.wikipedia.org/wiki/Iraq_War",
+          "s": "ויקיפדיה · היום בהיסטוריה"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-14T13:55:25.794Z"
+}

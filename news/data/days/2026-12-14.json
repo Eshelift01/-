@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T13:55:25.794Z",
+  "fact": {
+    "id": "f001",
+    "category": "היסטוריה",
+    "place": "אנגליה / מקסיקו",
+    "title": "אוניברסיטת אוקספורד ותיקה מהאימפריה האצטקית",
+    "text": "הוראה התקיימה באוקספורד כבר בסביבות 1096, ואילו טנוצ'טיטלן, בירת האצטקים, נוסדה רק ב-1325. האוניברסיטה פעלה כבר יותר מ-200 שנה כשהאצטקים הקימו את עירם."
+  },
+  "riddle": {
+    "id": "r001",
+    "level": "קל",
+    "type": "חשיבה",
+    "question": "מחבט וכדור עולים יחד 1.10 ₪. המחבט יקר מהכדור בשקל אחד בדיוק. כמה עולה הכדור?",
+    "answer": "5 אגורות. אם הכדור עולה 0.05 ₪, המחבט עולה 1.05 ₪ והסכום הוא 1.10 ₪. התשובה האינטואיטיבית, 10 אגורות, לא נכונה: אז המחבט היה עולה 1.10 ₪ והסכום היה 1.20 ₪."
+  },
+  "categories": [
+    {
+      "id": "current",
+      "name": "אקטואליה"
+    },
+    {
+      "id": "security",
+      "name": "ביטחון"
+    },
+    {
+      "id": "tech",
+      "name": "טכנולוגיה"
+    },
+    {
+      "id": "economy",
+      "name": "כלכלה"
+    },
+    {
+      "id": "science",
+      "name": "מדע"
+    },
+    {
+      "id": "history",
+      "name": "היסטוריה"
+    }
+  ],
+  "news": {
+    "current": [
+      {
+        "title": "ניהל כנופיית שודדים ממעצר - בהשראת המנגה: עונש מוות ל\"בוס\" שהטיל אימה על יפן",
+        "link": "https://www.ynet.co.il/news/article/by8n9i6gxe",
+        "summary": "מתוך מתקן מעצר בפיליפינים גייס יוקי וואטנבה (42) עבריינים באינטרנט, ושלח אותם לבצע מעשי שוד אלימים ברחבי יפן - שבאחד מהם נרצחה קשישה בת 90. מנהיגי הכנופיה אימצו כינויים של דמויות מסדרות מנגה פופולריות, והפרשה חשפה את הדור החדש של הפשע המאורגן במדינה. בית…",
+        "date": "2026-12-14T13:28:24.000Z",
+        "source": "ynet"
+      },
+      {
+        "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+        "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+        "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
+        "date": "2026-12-14T12:38:03.000Z",
+        "source": "BBC World"
+      },
+      {
+        "title": "Players attack referee at a Uganda match over a decision dispute",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
+        "summary": "A fight broke out between a referee and a player at a football match in Uganda following a dispute",
+        "date": "2026-12-14T12:23:52.000Z",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "נתניהו על ועדת החקירה הממלכתית: \"זו ועדת טיוח שתוצאותיה ידועות מראש\"",
+        "link": "https://www.ynet.co.il/news/article/hjr00wvtlxe",
+        "summary": "אחרי יותר מ-3 שנים שבהן נמנע מהקמת ועדת חקירה, ראש האופוזיציה תקף בישיבת סיעת הליכוד את החלטת הממשלה החדשה לחקור את המחדל שקרה תחת כהונתו: \"זה מחזה ראווה שלא צריך אותו. הוועדה הזו באה לפלג את העם\"",
+        "date": "2026-12-14T13:25:53.000Z",
+        "source": "ynet"
+      },
+      {
+        "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+        "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+        "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
+        "date": "2026-12-14T12:36:25.000Z",
+        "source": "BBC World"
+      },
+      {
+        "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
+        "link": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
+        "summary": "Judge Tarek Bitar has issued summonses for ex-prime minister Hassan Diab and others.",
+        "date": "2026-12-14T11:58:35.000Z",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "מיליוני צפיות, רבבות לייקים, יותר מ-100 מדינות: הנאום הוויראלי של לפיד",
+        "link": "https://www.ynet.co.il/news/article/by472lag7l",
+        "summary": "יותר מ-2,400 ידיעות ב-34 שפות, עשרות אלפי סימוני \"אהבתי\" ב-X וסיקור נרחב בכלי התקשורת המובילים בעולם: נאום הכניסה של שר החוץ הנכנס עורר הדים נרחבים בעולם המערבי, בגרמניה תהו אם לפיד הוא \"האיש שיציל את שמה של ישראל\". קולות של תקווה באירופה, שר החוץ הדני: \"המום…",
+        "date": "2026-12-14T12:59:22.000Z",
+        "source": "ynet"
+      },
+      {
+        "title": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
+        "link": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+        "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+        "date": "2026-12-14T11:12:55.000Z",
+        "source": "BBC World"
+      },
+      {
+        "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
+        "link": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
+        "summary": "Local officials blame Houthi attacks for civilian casualties, attack on amputee centre at al-Thawra General Hospital.",
+        "date": "2026-12-14T11:48:32.000Z",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "בדרך חזרה מטראמפ: גישושים לקיום פגישה בין איזנקוט למלך מרוקו",
+        "link": "https://www.ynet.co.il/news/article/ryrpwvag7l",
+        "summary": "אחרי האיגרת ששלח מוחמד השישי ובה נכתב כי למינויו של ראש הממשלה החדש \"יש משמעות מיוחדת עבור מרוקו\", נבחנת אפשרות לפגישה בין השניים. מאחורי הקלעים נבדקת האפשרות כי הוא יבצע נחיתת ביניים בשובו מארה\"ב. בכיר ישראלי העריך: \"יש סיכוי שזה יקרה, הוא לא ענק\". בסביבת…",
+        "date": "2026-12-14T12:55:45.000Z",
+        "source": "ynet"
+      }
+    ],
+    "security": [
+      {
+        "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
+        "link": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
+        "summary": "Chinese officials hoped the likes of Taiwan, Japan and the United States noticed not just the unprecedented volume of weaponry at the show, but the modernity of it.",
+        "date": "2026-12-14T11:34:35.000Z",
+        "source": "Defense News"
+      },
+      {
+        "title": "Beyond the tyranny of distance: Rethinking military readiness in the Pacific",
+        "link": "https://breakingdefense.com/2026/12/beyond-the-tyranny-of-distance-rethinking-military-readiness-in-the-pacific/",
+        "summary": "[Sponsored] From resilient infrastructure and trusted autonomy to coalition interoperability, the Pacific demands capabilities that give warfighters more options and fewer dependencies.",
+        "date": "2026-12-14T13:50:00.000Z",
+        "source": "Breaking Defense"
+      },
+      {
+        "title": "Defense tech industry bracing for funding contraction",
+        "link": "https://breakingdefense.com/2026/12/defense-tech-industry-bracing-for-funding-contraction/",
+        "summary": "“There’s going to be massive consolidation,” Jordan Blashek, a general partner with Overmatch Ventures, told Breaking Defense during the recent Reagan National Defense Forum.",
+        "date": "2026-12-14T13:30:00.000Z",
+        "source": "Breaking Defense"
+      }
+    ],
+    "tech": [
+      {
+        "title": "התוכנית הזו תסדר לכם פיילוטים אצל לקוחות גלובליים",
+        "link": "https://www.geektime.co.il/optimove-accelerator-2026/",
+        "summary": "יזמים יכולים לבנות היום מוצר בתוך כמה שבועות בעזרת מודלי AI. אבל למצוא לו לקוחות בחו\"ל זה כבר סיפור אחר. גם אם יש לסטארטאפ כלים שחוסכים שעות עבודה לצוותי השיווק, לפעמים עוברים חודשים עד שהוא מצליח לקבוע פגישה עם מנהלת שיווק ברשת קמעונאית בארה\"ב. הפגישות האלה…",
+        "date": "2026-12-14T12:33:52.000Z",
+        "source": "גיקטיים"
+      },
+      {
+        "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+        "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+        "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+        "date": "2026-12-14T12:00:59.000Z",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "The best games of 2026",
+        "link": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+        "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking…",
+        "date": "2026-12-14T12:00:00.000Z",
+        "source": "The Verge"
+      },
+      {
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+        "date": "2026-12-13T21:51:05.000Z",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "אחרי שסירב לאקזיט, סטארטאפ הקוונטום הישראלי חושף סבב גיוס חדש",
+        "link": "https://www.geektime.co.il/quamcore-raises-34m/",
+        "summary": "הפידים שלכם כנראה היו מלאים במילה \"קוונטי\" בשבועיים האחרונים, בעיקר סביב הצפנה פוסט-קוונטית – על רקע הגילויים של מעבדות ה-AI והחשש משבירת שיטות הצפנה קריטיות. סטארטאפ ישראלי בתחום הקוונטים, שרוצה להכניס מחשבים קוונטיים קטנים למקרר, חושף היום סבב גיוס וכבר…",
+        "date": "2026-12-14T12:00:01.000Z",
+        "source": "גיקטיים"
+      },
+      {
+        "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+        "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+        "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+        "date": "2026-12-13T12:05:14.000Z",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Xbox lifts bans triggered by profane GTA VI achievement",
+        "link": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+        "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in chapter two of…",
+        "date": "2026-12-14T10:36:50.000Z",
+        "source": "The Verge"
+      },
+      {
+        "title": "The best apps to make new friends right now",
+        "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+        "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+        "date": "2026-12-13T20:00:00.000Z",
+        "source": "TechCrunch"
+      },
+      {
+        "title": "אילת רוצה את הסטארטאפ שלכם, ויש לה הצעה בשווי מיליון שקל בשנה",
+        "link": "https://www.geektime.co.il/open-seanovation-2026/",
+        "summary": "כמה חודשים הסטארטאפ שלכם יכול לשרוד לפני שנגמר הכסף בקופה? זאת כנראה השאלה שהכי מלחיצה מייסדים ובכירים בהייטק, במיוחד בישראל. משך ה-Runway מושפע מגורמים רבים: חברות מגייסות בדולרים אבל משלמות שכר והוצאות מקומיות בשקלים, מה שמגדיל את ה-Burn Rate בפועל; מודלים…",
+        "date": "2026-12-14T09:23:22.000Z",
+        "source": "גיקטיים"
+      },
+      {
+        "title": "Justice made more music for GTA VI than the rest of their albums combined",
+        "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+        "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and…",
+        "date": "2026-12-13T19:43:13.000Z",
+        "source": "The Verge"
+      }
+    ],
+    "economy": [
+      {
+        "title": "הדוח שחושף: לקרפור יש גירעון של מעל מיליארד שקל בהון החוזר",
+        "link": "https://www.globes.co.il/news/article.aspx?did=1001567372#utm_source=RSS",
+        "summary": "בצל המגעים למכירת השליטה ברשת ולמכירת כ-30 סניפים: קרפור מתקשה להרוויח מהפעילות, ויש לה גירעון עצום בהון החוזר, שמסביר את הלחץ • בעלת השליטה אלקטרה צריכה איבדה בשנה האחרונה כ-1.4 מיליארד שקל משווייה",
+        "date": "2026-12-14T13:45:00.000Z",
+        "source": "גלובס"
+      },
+      {
+        "title": "AJ Bell latest firm hit by suspected cyber attack",
+        "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+        "summary": "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
+        "date": "2026-12-14T13:31:30.000Z",
+        "source": "BBC Business"
+      },
+      {
+        "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+        "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+        "summary": "CNBC is now accepting nominations for its 15th annual Disruptor 50 list.",
+        "date": "2026-12-14T13:43:44.000Z",
+        "source": "CNBC"
+      },
+      {
+        "title": "רשת הסופרמרקטים סיטי מרקט מתרחבת בהשקעה של כ-18 מיליון שקל",
+        "link": "https://www.globes.co.il/news/article.aspx?did=1001567368#utm_source=RSS",
+        "summary": "סיטי מרקט, שבבעלות יוסי שוורץ, הודיעה על פתיחת שלושה סניפים בבעלות הרשת ועל צירוף שני סניפי זכיינים • המהלך מגיע כשלושה חודשים לאחר שהרשת חתמה על עסקה למכירת 11 מסניפיה לרשת הקמעונאות \"100 ומעבר\" תמורת כ-35 מיליון שקל, כחלק מתוכנית למימון המשך התרחבותה",
+        "date": "2026-12-14T13:23:00.000Z",
+        "source": "גלובס"
+      },
+      {
+        "title": "Woman wins a shop rent-free for a year",
+        "link": "https://www.bbc.co.uk/news/videos/cq4gnm01ygklo?at_medium=RSS&at_campaign=rss",
+        "summary": "Britain's high streets are in big trouble, buffeted by our shift to online shopping and rising costs. Empty shops and big brands on the brink have left many of them shadows of what they used to be. But in towns and cities up and down the land, people are…",
+        "date": "2026-12-14T12:59:11.000Z",
+        "source": "BBC Business"
+      },
+      {
+        "title": "We're selling more shares of a big 2026 winner to protect profits",
+        "link": "https://www.cnbc.com/investingclub/2026/12/14/were-selling-more-shares-of-a-big-2026-winner-to-protect-profits-.html",
+        "summary": "We don't want to let our big gains slip away.",
+        "date": "2026-12-14T13:41:04.000Z",
+        "source": "CNBC"
+      },
+      {
+        "title": "איזנקוט התחייב: \"בתוך שנה וחצי - חמאס יפורק או יושמד\"",
+        "link": "https://www.globes.co.il/news/article.aspx?did=1001567309#utm_source=RSS",
+        "summary": "רה\"מ הכריז רשמית בישיבת הממשלה: \"הצעד הראשון - קבלת אחריות על העבר. נאשר היום הקמת ועדת חקירה ממלכתית לטבח 7.10\" • ימים אחרי השבעת ממשלת איזנקוט, טראמפ קובע כי חילופי השלטון בישראל משפרים את הסיכויים להרחבת הסכמי אברהם – ומאשר שממשלו כבר לוחץ על סעודיה להצטרף…",
+        "date": "2026-12-14T13:21:00.000Z",
+        "source": "גלובס"
+      },
+      {
+        "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+        "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+        "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+        "date": "2026-12-14T12:53:07.000Z",
+        "source": "BBC Business"
+      },
+      {
+        "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+        "link": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+        "summary": "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About half of managers surveyed in November used it to broaden research coverage.",
+        "date": "2026-12-14T13:14:07.000Z",
+        "source": "CNBC"
+      },
+      {
+        "title": "זה הסוקר שיחליף את מנו גבע בחדשות 12",
+        "link": "https://www.globes.co.il/news/article.aspx?did=1001567346#utm_source=RSS",
+        "summary": "חדשות 12 מצרפת את צוריאל שרון, ראש מכון המחקר דיירקט פולס, לתפקיד הסוקר הפוליטי של הערוץ במקום מנו גבע • השינוי מגיע לאחר שגבע הודיע על הפסקת שיתוף-הפעולה עם חדשות 12 בתחום הסקרים הפוליטיים לצורך הפקת לקחים",
+        "date": "2026-12-14T13:11:00.000Z",
+        "source": "גלובס"
+      }
+    ],
+    "science": [
+      {
+        "title": "Geminid meteor shower peaks in one of the most active displays of the year",
+        "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+        "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+        "date": "2026-12-14T08:12:34.000Z",
+        "source": "BBC Science"
+      },
+      {
+        "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
+        "summary": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that an SGLT2 inhibitor can significantly reduce inflammatory…",
+        "date": "2026-12-14T13:19:35.000Z",
+        "source": "ScienceDaily"
+      },
+      {
+        "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+        "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+        "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+        "date": "2026-12-14T05:05:00.000Z",
+        "source": "NASA"
+      },
+      {
+        "title": "Landslip leaves 3ft cracks on fast-eroding coast",
+        "link": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
+        "summary": "Road at Aldbrough collapses in places, but residents say they are \"used to living with\" the problem.",
+        "date": "2026-12-14T05:59:52.000Z",
+        "source": "BBC Science"
+      },
+      {
+        "title": "The secret to deeper, more restorative sleep may begin long before bedtime",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
+        "summary": "Getting more bright light during the day could be a surprisingly simple way to improve sleep at night. Researchers found that people with brighter daytime light exposure tended to fall asleep earlier, while those with more consistent light routines…",
+        "date": "2026-12-14T13:10:00.000Z",
+        "source": "ScienceDaily"
+      },
+      {
+        "title": "Record Heat in California’s Coastal Waters",
+        "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+        "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+        "date": "2026-12-14T05:01:00.000Z",
+        "source": "NASA"
+      },
+      {
+        "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+        "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+        "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
+        "date": "2026-12-14T01:09:17.000Z",
+        "source": "BBC Science"
+      },
+      {
+        "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+        "summary": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The…",
+        "date": "2026-12-14T13:02:35.000Z",
+        "source": "ScienceDaily"
+      },
+      {
+        "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+        "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+        "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of…",
+        "date": "2026-12-13T16:59:26.000Z",
+        "source": "NASA"
+      },
+      {
+        "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+        "summary": "A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of light caused by gravity. The single snapshot showcases Roman’s…",
+        "date": "2026-12-14T12:54:38.000Z",
+        "source": "ScienceDaily"
+      }
+    ],
+    "history": [
+      {
+        "title": "835: In the Sweet Dew incident, Emperor Wenzong of the Tang dynasty conspired to kill the powerful eunuchs of the Tang court, but the plot was foiled.",
+        "link": "https://en.wikipedia.org/wiki/Sweet_Dew_incident",
+        "summary": "The Sweet Dew incident or Ganlu incident was a failed coup on 14 December 835 by Emperor Wenzong of the Chinese Tang dynasty to seize power from the eunuchs. The emperor planned to kill the eunuchs with the aid of the chancellor Li Xun and the general Zheng…",
+        "source": "ויקיפדיה · היום בהיסטוריה",
+        "date": null,
+        "year": 835
+      },
+      {
+        "title": "1814: War of 1812: The Royal Navy seizes control of Lake Borgne, Louisiana.",
+        "link": "https://en.wikipedia.org/wiki/War_of_1812",
+        "summary": "The War of 1812 was a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars. The United States declared war on Britain on 18 June 1812. Although peace terms…",
+        "source": "ויקיפדיה · היום בהיסטוריה",
+        "date": null,
+        "year": 1814
+      },
+      {
+        "title": "1863: American Civil War: The Battle of Bean's Station, the final battle of the Knoxville campaign, was fought in Grainger County, Tennessee.",
+        "link": "https://en.wikipedia.org/wiki/American_Civil_War",
+        "summary": "The American Civil War was fought in the United States between the Union and the Confederacy, which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of…",
+        "source": "ויקיפדיה · היום בהיסטוריה",
+        "date": null,
+        "year": 1863
+      },
+      {
+        "title": "1913: Haruna (pictured), the fourth and last Japanese battlecruiser of the Kongō class, was launched and went on to serve in both world wars.",
+        "link": "https://en.wikipedia.org/wiki/Japanese_battleship_Haruna",
+        "summary": "Haruna was a warship of the Imperial Japanese Navy during World War I and World War II. Designed by the British naval engineer George Thurston, she was the fourth and last battlecruiser of the Kongō class, amongst the most heavily armed ships of their type in…",
+        "source": "ויקיפדיה · היום בהיסטוריה",
+        "date": null,
+        "year": 1913
+      },
+      {
+        "title": "1948: American physicists Thomas T. Goldsmith Jr. and Estle Ray Mann were awarded a patent for their cathode-ray tube amusement device, the first interactive electronic game.",
+        "link": "https://en.wikipedia.org/wiki/Thomas_T._Goldsmith_Jr.",
+        "summary": "Thomas Toliver Goldsmith Jr. was an American television pioneer, the co-inventor of the cathode-ray tube amusement device, and a professor of physics at Furman University.",
+        "source": "ויקיפדיה · היום בהיסטוריה",
+        "date": null,
+        "year": 1948
+      },
+      {
+        "title": "1972: Upon completing the third extra-vehicular activity of Apollo 17, American astronaut Gene Cernan became the last person to date to walk on the Moon.",
+        "link": "https://en.wikipedia.org/wiki/Extravehicular_activity",
+        "summary": "Extravehicular activity (EVA) is any activity performed by an astronaut in outer space outside of a spacecraft. This includes spacewalks, lunar or planetary surface exploration, and stand-up EVAs (SEVAs) where astronauts stand through an open hatch without…",
+        "source": "ויקיפדיה · היום בהיסטוריה",
+        "date": null,
+        "year": 1972
+      },
+      {
+        "title": "1998: Kosovo War: Yugoslav forces ambushed a group of Kosovo Liberation Army militants attempting to smuggle weapons into Yugoslavia from Albania.",
+        "link": "https://en.wikipedia.org/wiki/Kosovo_War",
+        "summary": "The Kosovo War was an armed conflict in Kosovo that lasted from 28 February 1998 until 11 June 1999. It was fought between the forces of the Federal Republic of Yugoslavia (FRY), which controlled Kosovo before the war, and the Kosovo Albanian separatist…",
+        "source": "ויקיפדיה · היום בהיסטוריה",
+        "date": null,
+        "year": 1998
+      },
+      {
+        "title": "2008: Iraq War: Shoes were tossed at U.S. president George W. Bush during his joint press conference with Iraqi prime minister Nouri al-Maliki in Baghdad.",
+        "link": "https://en.wikipedia.org/wiki/Iraq_War",
+        "summary": "The Iraq War, also referred to as the Second Gulf War, was a protracted armed conflict in Iraq from 2003 to 2011. It began in March 2003 with the invasion by a United States–led coalition, which resulted in the overthrow of the Ba'athist government of Saddam…",
+        "source": "ויקיפדיה · היום בהיסטוריה",
+        "date": null,
+        "year": 2008
+      }
+    ]
+  }
+}

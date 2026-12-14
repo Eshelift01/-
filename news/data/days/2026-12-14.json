@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T13:55:25.794Z",
+  "updatedAt": "2026-12-14T13:56:44.383Z",
   "fact": {
     "id": "f001",
     "category": "היסטוריה",
@@ -116,6 +116,13 @@
     ],
     "security": [
       {
+        "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+        "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+        "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+        "date": "2026-12-14T11:03:53.000Z",
+        "source": "BBC Middle East"
+      },
+      {
         "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
         "link": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
         "summary": "Chinese officials hoped the likes of Taiwan, Japan and the United States noticed not just the unprecedented volume of weaponry at the show, but the modernity of it.",
@@ -130,11 +137,53 @@
         "source": "Breaking Defense"
       },
       {
+        "title": "Pentagon has approved classified version of long-awaited cyber strategy, sources say",
+        "link": "https://www.defenseone.com/policy/2026/12/pentagon-cyber-strategy/417752/",
+        "summary": "It’s not known whether a public version of the strategy, the first overhaul since 2023, will be released.",
+        "date": "2026-12-11T22:27:00.000Z",
+        "source": "Defense One"
+      },
+      {
+        "title": "A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing",
+        "link": "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing/",
+        "summary": "Two phenomena are colliding in the defense technology market: a massive infusion of venture capital and cuts to the Pentagon’s independent test and evaluation enterprise. Taken together, they portend a perfect storm of risk, in which the best-capitalized…",
+        "date": "2026-12-14T09:00:20.000Z",
+        "source": "War on the Rocks"
+      },
+      {
+        "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
+        "link": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-219",
+        "summary": "Having mixed feelings about bunker busters... The post Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week appeared first on TWZ .",
+        "date": "2026-12-11T22:05:00.000Z",
+        "source": "The War Zone"
+      },
+      {
+        "title": "Trump to host new Israeli PM in Florida next week",
+        "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+        "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+        "date": "2026-12-14T05:17:58.000Z",
+        "source": "BBC Middle East"
+      },
+      {
+        "title": "Adversary drone cooperation expands amid new, higher casualty numbers",
+        "link": "https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/",
+        "summary": "The consequences of growing adversary drone capabilities are proving worse than previously understood, write two think tank directors.",
+        "date": "2026-12-11T21:01:42.000Z",
+        "source": "Defense News"
+      },
+      {
         "title": "Defense tech industry bracing for funding contraction",
         "link": "https://breakingdefense.com/2026/12/defense-tech-industry-bracing-for-funding-contraction/",
         "summary": "“There’s going to be massive consolidation,” Jordan Blashek, a general partner with Overmatch Ventures, told Breaking Defense during the recent Reagan National Defense Forum.",
         "date": "2026-12-14T13:30:00.000Z",
         "source": "Breaking Defense"
+      },
+      {
+        "title": "Foreign hackers targeted Cyber Command: sources",
+        "link": "https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/",
+        "summary": "Some intrusion attempts appear to have used a modified version of Artex, an AI hacking tool linked to a Chinese engineer.",
+        "date": "2026-12-11T01:00:00.000Z",
+        "source": "Defense One"
       }
     ],
     "tech": [

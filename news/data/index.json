@@ -69,6 +69,12 @@
         },
         {
           "c": "security",
+          "t": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "l": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "s": "BBC Middle East"
+        },
+        {
+          "c": "security",
           "t": "China shows stealth jets, copters, drones at in-your-face air show for the world",
           "l": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
           "s": "Defense News"
@@ -81,9 +87,45 @@
         },
         {
           "c": "security",
+          "t": "Pentagon has approved classified version of long-awaited cyber strategy, sources say",
+          "l": "https://www.defenseone.com/policy/2026/12/pentagon-cyber-strategy/417752/",
+          "s": "Defense One"
+        },
+        {
+          "c": "security",
+          "t": "A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing",
+          "l": "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing/",
+          "s": "War on the Rocks"
+        },
+        {
+          "c": "security",
+          "t": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
+          "l": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-219",
+          "s": "The War Zone"
+        },
+        {
+          "c": "security",
+          "t": "Trump to host new Israeli PM in Florida next week",
+          "l": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+          "s": "BBC Middle East"
+        },
+        {
+          "c": "security",
+          "t": "Adversary drone cooperation expands amid new, higher casualty numbers",
+          "l": "https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/",
+          "s": "Defense News"
+        },
+        {
+          "c": "security",
           "t": "Defense tech industry bracing for funding contraction",
           "l": "https://breakingdefense.com/2026/12/defense-tech-industry-bracing-for-funding-contraction/",
           "s": "Breaking Defense"
+        },
+        {
+          "c": "security",
+          "t": "Foreign hackers targeted Cyber Command: sources",
+          "l": "https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/",
+          "s": "Defense One"
         },
         {
           "c": "tech",
@@ -316,5 +358,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-14T13:55:25.794Z"
+  "updatedAt": "2026-12-14T13:56:44.383Z"
 }

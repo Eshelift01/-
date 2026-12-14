@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>הדף היומי · אקטואליה פרטית</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <div class="masthead-top">
+        <span id="greg-date"></span>
+        <button id="theme-toggle" class="icon-btn" aria-label="מצב כהה/בהיר" title="מצב כהה/בהיר">◐</button>
+        <span id="heb-date"></span>
+      </div>
+      <h1><a href="#/">הדף היומי</a></h1>
+      <p class="tagline">עובדה, חידה וחדשות מהעולם · כל יום מחדש</p>
+      <nav class="mainnav">
+        <a href="#/" data-route="today">היום</a>
+        <a href="#/archive" data-route="archive">ארכיון</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="wrap" aria-live="polite">
+    <p class="loading">טוען…</p>
+  </main>
+
+  <footer class="wrap footer">
+    <span id="updated"></span>
+    <span>התוכן מתעדכן אוטומטית כל בוקר · כותרות החדשות מקושרות למקור</span>
+  </footer>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
